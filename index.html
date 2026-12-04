@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <!-- Greeting Section -->
+    <section class="card greeting-card" aria-label="Greeting">
+      <div class="greeting-top">
+        <button type="button" id="theme-toggle" class="btn btn-light">Dark Mode</button>
+      </div>
+      <div id="current-time" class="time">00:00:00</div>
+      <div id="current-date" class="date">Loading date...</div>
+      <h1 id="greeting-text" class="greeting">Good Morning</h1>
+      <div class="name-control">
+        <input
+          type="text"
+          id="custom-name-input"
+          placeholder="Your name..."
+          autocomplete="off"
+        />
+        <button type="button" id="save-name-btn" class="btn btn-light">Save Name</button>
+      </div>
+    </section>
+
+    <div class="grid-two">
+      <!-- Focus Timer Section -->
+      <section class="card timer-card" aria-label="Focus Timer">
+        <h2>Focus Timer</h2>
+        <div id="timer-display" class="timer-display">25:00</div>
+        <div class="timer-controls">
+          <button type="button" id="start-btn" class="btn btn-primary">Start</button>
+          <button type="button" id="stop-btn" class="btn btn-secondary">Stop</button>
+          <button type="button" id="reset-btn" class="btn btn-light">Reset</button>
+        </div>
+        <div class="timer-custom">
+          <label for="custom-minutes">Minutes:</label>
+          <input type="number" id="custom-minutes" min="1" max="120" value="25" />
+          <button type="button" id="set-timer-btn" class="btn btn-light">Set</button>
+        </div>
+      </section>
+
+      <!-- Tasks Section -->
+      <section class="card tasks-card" aria-label="Tasks">
+        <h2>Tasks</h2>
+        <form id="task-form" class="input-row">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Add a new task..."
+            autocomplete="off"
+          />
+          <button type="submit" id="add-task-btn" class="btn btn-primary">Add</button>
+        </form>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </div>
+
+    <!-- Quick Links Section -->
+    <section class="card links-card" aria-label="Quick Links">
+      <h2>Quick Links</h2>
+      <form id="link-form" class="input-row">
+        <input
+          type="text"
+          id="link-name-input"
+          placeholder="Link name"
+          autocomplete="off"
+        />
+        <input
+          type="url"
+          id="link-url-input"
+          placeholder="URL (https://...)"
+          autocomplete="off"
+        />
+        <button type="submit" id="add-link-btn" class="btn btn-primary">Add Link</button>
+      </form>
+      <div id="links-list" class="links-list"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
